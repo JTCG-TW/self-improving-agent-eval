@@ -1,2 +1,39 @@
-node_modules
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Environment
+.env
+
+# Test results & backups
+agent_eval/results/
+agent_eval/backups/
+
+# OAuth tokens (sensitive)
+agent_eval/config/gmail_token.json
+agent_eval/config/google_oauth_mail.json
+
+# uv
+.python-version
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+/tmp/
+
+# Preview HTML / images (generated)
+docs/*.html
+docs/*.png
+*.png
+
+# uv lock
+uv.lock
