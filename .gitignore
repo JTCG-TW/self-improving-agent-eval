@@ -18,6 +18,9 @@ agent_eval/config/google_oauth_mail.json
 # uv
 .python-version
 
+# Claude config (not project code)
+.claude/
+
 # IDE
 .vscode/
 .idea/
